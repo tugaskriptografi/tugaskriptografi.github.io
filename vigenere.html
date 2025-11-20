@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vigenere - Aplikasi Kriptografi V.2025</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <h1><a href="index.html" class="hero-home">Aplikasi Kriptografi V.2025</a></h1>
+      <p class="subtitle">Dibuat oleh : MUHAMMAD REZA NIBRASMAHALI</p>
+    </div>
+  </header>
+
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-home" aria-label="Home"><span class="site-icon">🔐</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="caesar.html">Caesar Chyper</a></li>
+        <li><a href="vigenere.html" class="active">Vigenere</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <div class="search-wrap">
+        <input id="search" type="text" placeholder="Cari" aria-label="Cari" />
+        <button id="searchBtn" class="btn primary">Cari</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-area">
+    <section class="cards" style="grid-template-columns:1fr;">
+      <article class="feature" style="background:#fff;padding:18px;border-radius:6px">
+        <h3>Vigenere</h3>
+        <p>Enkripsi dan Dekripsi menggunakan Algoritma Vigenere Cipher.</p>
+
+        <div class="cipher-form">
+          <label>Masukkan Teks</label>
+          <textarea id="vigenereInput" rows="5" placeholder="Ketik teks di sini..."></textarea>
+
+          <label>Kunci (kata)</label>
+          <input id="vigenereKey" type="text" placeholder="Masukkan kata kunci" />
+
+          <div class="cipher-actions">
+            <button id="vigenereEncrypt" class="btn encrypt" aria-label="Enkripsi">Enkripsi</button>
+            <button id="vigenereDecrypt" class="btn decrypt" aria-label="Dekripsi">Dekripsi</button>
+            <button id="vigenereClear" class="btn">Bersihkan</button>
+            <button id="vigenereCopy" class="btn">Salin</button>
+          </div>
+
+          <label>Hasil</label>
+          <textarea id="vigenereOutput" rows="5" readonly></textarea>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© 2025 Aplikasi Kriptografi</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

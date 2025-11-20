@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About - Aplikasi Kriptografi V.2025</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <h1><a href="index.html" class="hero-home">Aplikasi Kriptografi V.2025</a></h1>
+      <p class="subtitle">Dibuat oleh : MUHAMMAD REZA NIBRASMAHALI</p>
+    </div>
+  </header>
+
+  <nav class="top-nav">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="index.html" class="nav-home" aria-label="Home"><span class="site-icon">🔐</span></a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="caesar.html">Caesar Chyper</a></li>
+        <li><a href="vigenere.html">Vigenere</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+      </ul>
+      <div class="search-wrap">
+        <input id="search" type="text" placeholder="Search" aria-label="Search" />
+        <button id="searchBtn" class="btn primary">Search</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container main-area">
+    <section class="about-section">
+      <div class="about-grid">
+        <aside class="about-profile profile-card">
+          <div class="avatar">
+            <img src="avatar.png" alt="Avatar" width="120" height="120" loading="lazy" />
+          </div>
+          <div class="profile-body">
+            <h3>MUHAMMAD REZA NIBRASMAHALI</h3>
+            <p class="muted">Mahasiswa & Pengembang</p>
+            <p class="about-tag">Perancang aplikasi kriptografi edukasi.</p>
+            <div class="profile-actions">
+                <a href="mailto:rezanibrasm@example.com" class="btn primary">Kirim Email</a>
+              <button class="btn" onclick="alert('Fitur kontak belum tersedia')">Hubungi</button>
+            </div>
+            <div class="profile-meta">
+              <p><strong>Keahlian</strong></p>
+              <ul class="meta-list">
+                <li>JavaScript</li>
+                <li>HTML & CSS</li>
+                <li>Kriptografi klasik</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+
+        <article class="about-content feature">
+          <h3>Tentang</h3>
+          <p>Halo! Saya pembuat aplikasi ini. Berikut deskripsi singkat:</p>
+          <div class="about-body">
+            <p>Saya membuat aplikasi ini untuk mendemonstrasikan algoritma kriptografi klasik (Caesar dan Vigenere) untuk tujuan pendidikan. Tujuannya membantu pelajar memahami prinsip dasar enkripsi dan dekripsi melalui antarmuka yang sederhana dan interaktif.</p>
+            <p>Sorotan proyek:</p>
+            <ul class="icon-list">
+              <li>Interaktif: Enkripsi & Dekripsi real-time</li>
+              <li>UI responsif: Berfungsi di perangkat seluler dan desktop</li>
+              <li>Mengedepankan aksesibilitas: dukungan keyboard dan markup semantik</li>
+            </ul>
+            <p>Jika Anda menginginkan fitur tambahan—seperti impor/ekspor berkas, lebih banyak algoritma chiper (cipher), atau contoh penggunaan—silakan hubungi saya.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <small>© 2025 Aplikasi Kriptografi</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
